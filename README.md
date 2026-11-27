@@ -96,6 +96,6 @@ I'm passionate about turning data and ideas into useful, well-designed solutions
 
 *"Try to be better every day."* 🌅
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,6,20,24&section=footer" alt="Footer wave" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=FFFFFF&section=footer" width="100%" />
 
 </div>
