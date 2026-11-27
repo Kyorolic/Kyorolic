@@ -1,8 +1,9 @@
-<!-- Sunset palette: #0B00FF · #18ADDE . #CACAC6 · #E9127C · #FF003F -->
+<!-- Sunset palette: #0B00FF · #18ADDE · #CACAC6 · #E9127C · #FF003F -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,6,20,24&text=Christian%20Nathaniel&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Aspiring%20Data%20Analyst&descSize=18&descAlignY=60&animation=fadeIn" alt="Christian Nathaniel banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0B00FF,25:18ADDE,50:CACAC6,75:E9127C,100:FF003F&text=Christian%20Nathaniel&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Aspiring%20Data%20Analyst&descSize=18&descAlignY=60&animation=fadeIn" alt="Christian Nathaniel banner" width="100%" />
+
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9966&center=true&vCenter=true&width=700&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD!!!+Im+Christian;Learning+Technology,+Code,+Data,+and+Games!!" alt="Typing animation" />
