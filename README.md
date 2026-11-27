@@ -1,11 +1,11 @@
-<!-- Sunset palette: #FF5E62 · #FF9966 · #FFCC70 · #C471ED · #6A3093 -->
+<!-- Sunset palette: #0B00FF · #18ADDE . #CACAC6 · #E9127C · #FF003F -->
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,6,20,24&text=Christian%20Nathaniel&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20Student%20%7C%20Aspiring%20Data%20Analyst&descSize=18&descAlignY=60&animation=fadeIn" alt="Christian Nathaniel banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9966&center=true&vCenter=true&width=700&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81%E3%81%BF%E3%82%93%E3%81%AA!!!+HI+Im+Christian;Learning+Technology,+Code,+Data,+and+Games!!" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9966&center=true&vCenter=true&width=700&lines=%E5%A4%A7%E5%AE%B6%E5%A5%BD!!!+Im+Christian;Learning+Technology,+Code,+Data,+and+Games!!" alt="Typing animation" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 🎓 Information Systems student at Universitas Katolik Indonesia Atma Jaya
 🌱 Currently learning C, Python, Java, Figma, Finance & Data Analytics
 🎯 Goal: bridge technology, design, and business through data
-💭 Motto: "水の流れのように、人生を歩んでいく"
+💭 Motto: "如流水般，穿行于这一生"
 ```
 
 I'm passionate about turning data and ideas into useful, well-designed solutions.Through my studies, I am learning how technology can support business development and decision-making. I am currently developing my knowledge in both technology and business. 🌄
